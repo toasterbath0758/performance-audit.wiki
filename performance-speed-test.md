@@ -7,6 +7,7 @@ PC:
 <img width="1432" height="591" alt="image" src="https://github.com/user-attachments/assets/f38f724a-ca65-46d7-a6d5-f0285c3c962a" />
 <img width="1432" height="475" alt="image" src="https://github.com/user-attachments/assets/9270c43b-88eb-4748-b51f-abb8a7abe177" />
 
+MOBILE:
 wat er uit de test komt:
 * Reduce JavaScript execution time
 * Minimize main-thread work
@@ -24,3 +25,5 @@ de vertaling:
 * Verwijder JavaScript dat je niet gebruikt
 * Voorkom lange taken die alles vertragen
 * Meet en volg hoe snel dingen gebeuren in je code
+
+PC:
