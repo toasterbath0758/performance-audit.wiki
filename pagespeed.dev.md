@@ -6,7 +6,7 @@ https://pagespeed.web.dev/analysis/https-www-hva-nl/4frgwt2prt?form_factor=deskt
 
 
 
-## het verschil tussen de pagespeed.dev en de ingebouwde lighthouse test.
+## het verschil tussen de pagespeed.dev en de ingebouwde lighthouse test:
 
 ### mobile ingebouwde test:
 <img width="907" height="687" alt="image" src="https://github.com/user-attachments/assets/80556ae3-6e57-42be-a9fa-9c7f7e6f3e97" />
