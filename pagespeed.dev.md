@@ -17,7 +17,7 @@ https://pagespeed.web.dev/analysis/https-www-hva-nl/4frgwt2prt?form_factor=deskt
 ### pc ingebouwde test:
 
 <img width="899" height="698" alt="image" src="https://github.com/user-attachments/assets/28d2cd23-8a1c-46e3-9286-0a03b3d1f3fb" />
-### pc pagespeed.dev:
+### pc pagespeeddev:
 
 <img width="702" height="480" alt="image" src="https://github.com/user-attachments/assets/99bc62d5-ef9e-4e29-a4b3-9b4e525f1a66" />
 
