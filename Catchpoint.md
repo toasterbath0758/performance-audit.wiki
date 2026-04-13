@@ -3,5 +3,7 @@
 <img width="1732" height="622" alt="image" src="https://github.com/user-attachments/assets/24d47241-3f4c-4cf7-83ec-2b304fbe1156" />
 # ^^IK ZIE HIER DAT ER EIGENLIJK NIET PERSE VERRANDERINGEN GEMAAKT MOETEN WORDEN MAAR HET KAN NATUURLIJK ALTIJD BETER!
 
+_____
+
 <img width="710" height="335" alt="image" src="https://github.com/user-attachments/assets/3721310f-06fb-4fb7-bc80-b6f0f796873d" />
 <img width="1685" height="363" alt="image" src="https://github.com/user-attachments/assets/8c44819c-c39b-40d7-85d0-a3fa9a6f3033" />
