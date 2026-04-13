@@ -1,7 +1,7 @@
 <img width="1720" height="297" alt="image" src="https://github.com/user-attachments/assets/d5044742-f641-4d8b-894c-d249108e7585" />
 <img width="1738" height="670" alt="image" src="https://github.com/user-attachments/assets/50542640-036f-4bd2-80ff-2a039322b42b" />
 <img width="1732" height="622" alt="image" src="https://github.com/user-attachments/assets/24d47241-3f4c-4cf7-83ec-2b304fbe1156" />
-# ^^IK ZIE HIER DAT ER EIGENLIJK NIET PERSE VERRANDERINGEN GEMAAKT MOETEN WORDEN MAAR HET KAN NATUURLIJK ALTIJD BETER!
+# IK ZIE HIER DAT ER EIGENLIJK NIET PERSE VERRANDERINGEN GEMAAKT MOETEN WORDEN MAAR HET KAN NATUURLIJK ALTIJD BETER!
 
 _____
 
